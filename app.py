@@ -172,6 +172,8 @@ MOTIVOS_BASE = [
     "915 - Análise de pedidos de restituição",
     "956 - Pedido de Habilitação de crédito - Fap Judicial",
     "978 - Cancelamento pedidos REPORTO",
+    # --- Operacional ---
+    "OPERACIONAL DP",
     "Suporte",
     "Outros",
 ]
